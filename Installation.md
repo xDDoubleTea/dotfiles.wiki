@@ -13,5 +13,5 @@ cd ~/dotfiles
 chmod u+x ./setup.sh
 ./setup.sh
 ```
-Wait for the installation complete and reboot your pc.
+Wait for the installation to complete and reboot your pc.
 
