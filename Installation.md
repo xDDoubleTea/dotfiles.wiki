@@ -1,11 +1,9 @@
-# Installation
-
-## Requirements
+# Requirements
 
 - Arch linux (minimal installation is preferred.)  
 - A will to read some documentations.  
 
-## Command
+# Command
 
 ```bash
 git clone --recurse-submodules https://github.com/xDDoubleTea/dotfiles ~/dotfiles
